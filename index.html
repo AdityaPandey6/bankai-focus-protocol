@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08090e" />
+    <title>BANKAI — Focus Protocol</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Bankai home"><span class="brand-mark">卍</span><span>BANKAI</span><small>FOCUS PROTOCOL</small></a>
+        <div class="top-status"><span class="status-dot"></span><span id="statusLabel">SYSTEM READY</span></div>
+      </header>
+
+      <main class="stage">
+        <section class="hero-copy">
+          <p class="eyebrow">DISCIPLINE IS THE ULTIMATE POWER</p>
+          <h1>ENTER THE<br><em>FOCUS STATE.</em></h1>
+          <p class="subcopy">Every second brings you closer to your limit.<br>Stay present. Finish what you started.</p>
+        </section>
+
+        <section class="character-wrap" aria-label="3D warrior animation">
+          <div class="character-glow"></div>
+          <div id="scene"></div>
+          <div class="character-caption"><span>SUBJECT 001</span><i></i><span id="poseLabel">STANDING</span></div>
+        </section>
+
+        <section class="control-panel">
+          <div class="timer-block">
+            <div class="timer-label"><span class="pulse"></span> FOCUS SESSION</div>
+            <div id="timer" class="timer" role="timer" aria-live="off">25:00</div>
+            <div class="progress-track"><div id="progress" class="progress-fill"></div></div>
+            <div class="progress-meta"><span id="elapsedLabel">00:00 ELAPSED</span><span id="remainingLabel">25:00 REMAINING</span></div>
+          </div>
+
+          <div class="duration-row">
+            <span class="field-label">SESSION LENGTH</span>
+            <div class="duration-control">
+              <button id="minusBtn" class="step-btn" aria-label="Decrease duration">−</button>
+              <strong><span id="minutes">25</span><small>MIN</small></strong>
+              <button id="plusBtn" class="step-btn" aria-label="Increase duration">+</button>
+            </div>
+            <div class="presets">
+              <button class="preset active" data-min="25">25</button>
+              <button class="preset" data-min="45">45</button>
+              <button class="preset" data-min="60">60</button>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="startBtn" class="primary-btn"><span>▶</span> BEGIN ASCENSION</button>
+            <button id="resetBtn" class="secondary-btn" title="Reset session">↺</button>
+          </div>
+          <div class="hint" id="hint">Choose your duration. When the timer starts, the warrior begins to descend.</div>
+        </section>
+      </main>
+
+      <footer class="footer"><span>BUILD YOUR WILL.</span><span>NO DISTRACTIONS · NO EXCUSES</span><span>V 1.0.0</span></footer>
+      <div id="completionFlash" class="completion-flash" aria-hidden="true"></div>
+      <div id="completion" class="completion hidden" role="dialog" aria-modal="true">
+        <div class="completion-card">
+          <div class="completion-kicker">LIMIT REACHED</div>
+          <div class="completion-title">BANKAI.</div>
+          <p>THE SESSION IS COMPLETE.<br>YOU KEPT YOUR WORD.</p>
+          <button id="againBtn" class="primary-btn">RISE AGAIN</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
