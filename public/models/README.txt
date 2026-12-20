@@ -1,7 +1,7 @@
-BANKAI Goku model
+BANKAI character model
 
-The project includes the user's Mixamo FBX export:
-  goku-kneeling.fbx
+The app loads the rigged character and its embedded animation from:
+  new-character.fbx
 
-The file contains the skinned character and embedded animation clip.
-The app loads it with Three.js FBXLoader from /models/goku-kneeling.fbx.
+Three.js FBXLoader reads the model and animation clip. Timer progress scrubs
+the embedded clip from its start to its end.
